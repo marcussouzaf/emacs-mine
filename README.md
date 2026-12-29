@@ -4,6 +4,7 @@ Emacs 31 para **Common Lisp, C, C++, Zig e Verilog/SystemVerilog**, com
 autocomplete, linter, árvore de arquivos e tema. Os atalhos clássicos do Emacs
 continuam onde sempre estiveram.
 
+- [docs/INSTALAR-DEBIAN.md](docs/INSTALAR-DEBIAN.md): do zero, ou onde já existe um Emacs
 - [docs/ATALHOS.md](docs/ATALHOS.md): como usar no dia a dia
 - [docs/MANUTENCAO.md](docs/MANUTENCAO.md): atualizar Guix, Emacs e pacotes
 - [docs/SEGURANCA.md](docs/SEGURANCA.md): de onde vem cada coisa e quais CVEs foram tratados
@@ -23,7 +24,8 @@ O `install.sh`:
 1. instala os pacotes num perfil Guix **separado** (`~/.guix-extra-profiles/emacs-mine`);
 2. baixa o Verible e confere o SHA-256;
 3. cria os links `~/.emacs.d/init.el` e `~/.emacs.d/early-init.el` para este
-   repositório. O que já existir ali vai para `~/.emacs.d/backup-<data>/`.
+   repositório. O que já existir ali, ou em `~/.emacs`, vai para
+   `~/.emacs.d/backup-<data>/`.
 
 Como são links, editar aqui já muda o Emacs. Basta reiniciá-lo.
 

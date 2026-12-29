@@ -61,6 +61,14 @@ for file in early-init.el init.el; do
     ln -sfv "$src" "$dst"
 done
 
+# Se existirem, estes teriam prioridade sobre ~/.emacs.d/init.el.
+for old in "$HOME/.emacs" "$HOME/.emacs.el" "$HOME/.emacs.elc"; do
+    if [[ -e "$old" || -L "$old" ]]; then
+        mkdir -p "$backup"
+        mv -v "$old" "$backup/"
+    fi
+done
+
 echo "==> Programas do sistema"
 for program in gcc g++ sbcl zig zls git rg; do
     command -v "$program" >/dev/null || echo "  ausente: $program (veja o README)"
