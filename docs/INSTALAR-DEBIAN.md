@@ -53,6 +53,12 @@ git config user.name  "Marcus"
 git config user.email "SEU-ENDEREÇO@users.noreply.github.com"
 ```
 
+## 5. SBCL novo e Quicklisp (opcional)
+
+O `sbcl` do passo 1 já funciona no Emacs, mas é antigo. Para a versão atual e as
+bibliotecas, siga [COMMON-LISP.md](COMMON-LISP.md). Mantenha o do APT: é ele que
+compila o novo.
+
 ## Já existe um Emacs lá?
 
 Nada é apagado.

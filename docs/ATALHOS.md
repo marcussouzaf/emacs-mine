@@ -162,7 +162,8 @@ O LSP só liga em projetos em que você confia. Na primeira vez em cada projeto
 
 ## Common Lisp
 
-`M-x sly` abre o REPL.
+`M-x sly` abre o REPL. Para aprender a linguagem e montar projetos, veja o
+[tutorial](COMMON-LISP-TUTORIAL.md).
 
 | Tecla | O que faz |
 |---|---|
@@ -170,9 +171,9 @@ O LSP só liga em projetos em que você confia. Na primeira vez em cada projeto
 | `C-c C-k` | compilar o arquivo e mostrar os avisos |
 | `C-x C-e` | avaliar a expressão antes do cursor |
 | `C-c C-z` | ir ao REPL |
-| `C-c C-d h` | HyperSpec |
+| `C-c C-d C-h` | HyperSpec |
 | `C-c I` | inspecionar valor |
-| `C-c M-e` | expandir macro passo a passo |
+| `C-c C-m` | expandir a macro |
 
 O Paredit mantém os parênteses sempre equilibrados: `C-→` engole a próxima
 expressão, `C-←` devolve, `C-c s` ★ remove os parênteses em volta e `C-k` corta

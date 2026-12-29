@@ -100,5 +100,7 @@ guix gc
 
 ## Resto do sistema
 
-`gcc`, `sbcl` e `git` vêm do APT: `sudo apt update && sudo apt upgrade`. O `zig` e
-o `zls` você atualiza à mão, sempre os dois juntos na mesma versão 0.x.
+`gcc` e `git` vêm do APT: `sudo apt update && sudo apt upgrade`. O SBCL e o
+Quicklisp têm guia próprio, com a [rotina de
+atualização](COMMON-LISP.md#rotina-tem-versão-nova). O `zig` e o
+`zls` você atualiza à mão, sempre os dois juntos na mesma versão 0.x.

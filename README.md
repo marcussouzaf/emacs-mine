@@ -6,6 +6,9 @@ continuam onde sempre estiveram.
 
 - [docs/INSTALAR-DEBIAN.md](docs/INSTALAR-DEBIAN.md): do zero, ou onde já existe um Emacs
 - [docs/ATALHOS.md](docs/ATALHOS.md): como usar no dia a dia
+- [docs/EMACS-LISP.md](docs/EMACS-LISP.md): aprender Emacs Lisp, customizar e criar seus comandos
+- [docs/COMMON-LISP.md](docs/COMMON-LISP.md): instalar e atualizar SBCL e Quicklisp
+- [docs/COMMON-LISP-TUTORIAL.md](docs/COMMON-LISP-TUTORIAL.md): programar em Common Lisp, com projeto, Postgres e contêiner
 - [docs/MANUTENCAO.md](docs/MANUTENCAO.md): atualizar Guix, Emacs e pacotes
 - [docs/SEGURANCA.md](docs/SEGURANCA.md): de onde vem cada coisa e quais CVEs foram tratados
 
@@ -36,6 +39,7 @@ Como são links, editar aqui já muda o Emacs. Basta reiniciá-lo.
 | Guix | <https://guix.gnu.org> |
 | Emacs 31 | `guix time-machine -C guix/channels.scm -- install emacs` |
 | gcc, g++, sbcl, git, ripgrep | `sudo apt install build-essential sbcl git ripgrep` |
+| SBCL novo e Quicklisp (opcional) | [docs/COMMON-LISP.md](docs/COMMON-LISP.md); o SBCL do APT já basta para o Emacs |
 | zig e zls (mesma versão 0.x) | <https://ziglang.org/download> e <https://github.com/zigtools/zls/releases> |
 | Clipboard em `emacs -nw` | `sudo apt install wl-clipboard` |
 | Fonte | FiraCode Nerd Font (ícones); sem ela, usa outra fonte mono |

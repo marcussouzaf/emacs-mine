@@ -9,7 +9,10 @@ documento registra o que foi checado, o que foi mitigado e o que sobra.
 |---|---|---|
 | Emacs, pacotes, clangd, LLDB, Verilator | GNU Guix, commit fixo | canal autenticado; binários assinados |
 | Verible | release oficial da CHIPS Alliance | versão e SHA-256 fixos no `install.sh` |
-| gcc, sbcl, git | Ubuntu/Debian | assinatura do APT |
+| gcc, git | Ubuntu/Debian | assinatura do APT |
+| SBCL | tag oficial, compilada na máquina | assinatura GPG do mantenedor |
+| Quicklisp (o instalador) | quicklisp.org | assinatura GPG |
+| Bibliotecas do Quicklisp | quicklisp.org, por HTTP | **hash conferido à mão**, veja abaixo |
 | zig, zls | instalados por você em `/opt` | **não verificados aqui** |
 
 **MELPA não é usado**: ele publica direto do Git de cada autor, sem assinatura. O
@@ -62,6 +65,8 @@ que acabou de clonar sem olhar.** A lista fica em `~/.emacs.d/custom.el`.
 ## Cuidados que sobram
 
 - Depurar um programa é executá-lo: use o debugger só nos seus.
-- O Quicklisp (Common Lisp) não faz parte desta configuração. Bibliotecas
-  baixadas por ele não foram verificadas aqui.
+- O Quicklisp baixa por HTTP, sem criptografia, e não verifica assinatura.
+  [COMMON-LISP.md](COMMON-LISP.md#conferir-o-que-foi-baixado) mostra como comparar
+  os hashes por HTTPS. Isso prova que o arquivo é o que o Quicklisp publicou, não
+  que o código da biblioteca seja seguro: ela roda com as suas permissões.
 - Mantenha o sistema em dia: `sudo apt update && sudo apt upgrade`.
